@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Design tokens ─────────────────────────────────────────────────────── */
+:root {
+  /* Light mode (default) */
+  --bg:           #F8F9FA;
+  --surface-1:    #FFFFFF;
+  --surface-2:    #F0F2F5;
+  --border:       rgba(0 0 0 / 0.09);
+  --border-accent:rgba(0 102 204 / 0.3);
+  --text-1:       #212529;
+  --text-2:       #6C757D;
+  --text-3:       #ADB5BD;
+  --accent:       #0066CC;
+  --accent-dim:   rgba(0 102 204 / 0.1);
+  --orange:       #FF9800;
+  --win:          #28A745;
+  --loss:         #DC3545;
+}
+
+[data-theme="dark"] {
+  --bg:           #121212;
+  --surface-1:    #1E1E1E;
+  --surface-2:    #2A2A2A;
+  --border:       rgba(255 255 255 / 0.08);
+  --border-accent:rgba(77 148 255 / 0.3);
+  --text-1:       #E9ECEF;
+  --text-2:       #9099A2;
+  --text-3:       #4A5568;
+  --accent:       #4D94FF;
+  --accent-dim:   rgba(77 148 255 / 0.12);
+  --orange:       #FFA726;
+  --win:          #4CAF50;
+  --loss:         #F44336;
+}
+
+/* ─── Base ───────────────────────────────────────────────────────────────── */
+html, body {
+  background-color: var(--bg);
+  color: var(--text-1);
+}
+
+/* ─── Row expand animation ───────────────────────────────────────────────── */
+.expand-enter {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.expand-enter.open {
+  max-height: 600px;
+}
