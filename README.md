@@ -6,12 +6,18 @@ Full-stack web app for managing competitive TCG league standings with automated 
 
 ## Live Demo
 
-[YOUR_VERCEL_URL]
+**[https://league-manager-tcg.vercel.app/](https://league-manager-tcg.vercel.app/)**
 
-## Screenshot
+## Demo
 
-<!-- Add a GIF or screenshot here — record the import flow for best impact -->
-![App screenshot](docs/screenshot.png)
+<!-- 
+  TO ADD YOUR DEMO:
+  1. Record a screen capture (see portfolio checklist for exactly what to show)
+  2. Export as demo.gif and drag it into this repo via GitHub's web editor, OR commit it locally
+  3. Uncomment the line below:
+
+![TCG League Manager demo](demo.gif)
+-->
 
 ## Problem It Solves
 
@@ -88,7 +94,7 @@ hcunits.net renders its standings HTML server-side. The data is in the initial H
 
 ```bash
 # 1. Clone the repo and install dependencies
-git clone <repo-url>
+git clone https://github.com/BrunoLeoSanti/tcg-league-manager.git
 cd league-manager
 npm install
 

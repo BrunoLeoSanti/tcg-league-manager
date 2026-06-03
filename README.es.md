@@ -6,12 +6,18 @@ App web full-stack para gestionar standings de ligas TCG competitivas, con impor
 
 ## Demo en vivo
 
-[YOUR_VERCEL_URL]
+**[https://league-manager-tcg.vercel.app/](https://league-manager-tcg.vercel.app/)**
 
-## Screenshot
+## Demo
 
-<!-- Agregar GIF o screenshot acá — grabar el flujo de importación es lo más impactante -->
-![Screenshot de la app](docs/screenshot.png)
+<!--
+  PARA AGREGAR EL DEMO:
+  1. Grabá una captura de pantalla (ver checklist de portfolio para saber qué mostrar)
+  2. Exportá como demo.gif y arrastralo al repo desde el editor web de GitHub, O hacé commit local
+  3. Descomentá la línea de abajo:
+
+![TCG League Manager demo](demo.gif)
+-->
 
 ## El problema que resuelve
 
@@ -88,7 +94,7 @@ hcunits.net renderiza su HTML en el servidor. Los datos están en la respuesta H
 
 ```bash
 # 1. Clonar e instalar dependencias
-git clone <repo-url>
+git clone https://github.com/BrunoLeoSanti/tcg-league-manager.git
 cd league-manager
 npm install
 
